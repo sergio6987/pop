@@ -1,0 +1,6 @@
+.env
+dist/
+New Model.*
+node_modules
+pfp
+api.http
